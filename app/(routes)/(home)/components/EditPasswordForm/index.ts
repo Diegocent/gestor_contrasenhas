@@ -1,0 +1,2 @@
+export { EditPasswordForm } from "./EditPasswordForm";
+

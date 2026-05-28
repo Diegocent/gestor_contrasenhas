@@ -1,0 +1,2 @@
+export { PasswordsTable } from "./PasswordsTable";
+
